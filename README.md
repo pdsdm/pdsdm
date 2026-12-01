@@ -1,6 +1,6 @@
 # Hi, I'm Pepe
 
-I build AI agents and the products around them. Based in Madrid.
+I build AI agents and the products around them. Before AI, it was drones, robotics, 3D printing and jailbreaking iPhones. Based in Spain.
 
 <br>
 
